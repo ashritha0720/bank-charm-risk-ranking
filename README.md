@@ -1,4 +1,4 @@
-# bank-charm-risk-ranking
+# bank-churn-risk-ranking
 import streamlit as st
 import plotly.graph_objects as go
 import pandas as pd
